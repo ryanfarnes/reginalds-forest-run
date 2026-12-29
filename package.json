@@ -1,0 +1,11 @@
+{
+  "name": "reginalds-forest-run",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 3D forest running game in the browser, alone or with up to twelve players.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "^8.23.4" }
+}
